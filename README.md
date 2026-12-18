@@ -18,7 +18,7 @@ I am a semiconductor equipment engineer with approximately ten years of industri
 | Project | My contribution |
 | --- | --- |
 | [BidMate AI](https://github.com/Geun-ni/Bidmate_AI) | Document extraction, AI briefings, RAG question answering, and source verification (university team project) |
-| Confidence-Gated Text Classification | Compared TF-IDF/SVM models and explored selective LLM routing with my team. Results are exploratory and require independent validation. |
+| [Confidence-Gated Text Classification](https://github.com/choyonghee0538-create/text-mining-emotion-classification) | Compared TF-IDF/SVM models and explored selective LLM routing with my team. Results are exploratory and require independent validation. |
 | [ECP](https://github.com/choyonghee0538-create/ecp) · Private project | RAG/LLM-based equipment troubleshooting recommendation system. Repository access is restricted. |
 | Industrial automation | Experience in sensor monitoring, equipment log analysis, AMR integration, and LLM-assisted troubleshooting. |
 
