@@ -1,16 +1,30 @@
-## Hi there 👋
+# Cho Yonghee (조용희)
 
-<!--
-**choyonghee0538-create/choyonghee0538-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Industrial AI · AIoT · Applied AI Engineering**
 
-Here are some ideas to get you started:
+현장의 문제를 데이터와 AI로 해결합니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a semiconductor equipment engineer with approximately ten years of industrial experience, currently studying Information Engineering at Hanyang University. I enjoy identifying real-world engineering problems and building data-driven solutions that connect sensors, software, and AI.
+
+## Focus Areas
+
+- Industrial AI and equipment diagnostics
+- Adaptive sensing and resource-efficient on-device AI
+- Retrieval-augmented generation (RAG) and confidence-aware inference
+- Sensor data pipelines, IoT integration, and automation
+
+## Selected Work
+
+| Project | My contribution |
+| --- | --- |
+| [BidMate AI](https://github.com/Geun-ni/Bidmate_AI) | Document extraction, AI briefings, RAG question answering, and source verification (university team project) |
+| Confidence-Gated Text Classification | Compared TF-IDF/SVM models and explored selective LLM routing with my team. Results are exploratory and require independent validation. |
+| Industrial automation | Experience in sensor monitoring, equipment log analysis, AMR integration, and LLM-assisted troubleshooting. |
+
+## Technical Skills
+
+- **Languages:** Python · SQL · C#
+- **AI & Data:** SVM · TF-IDF · RAG · LLM APIs · Model evaluation
+- **Systems:** IoT sensors · AMR · Grafana · FastAPI · React · Linux · Git
+
+> Industrial projects are described at a high level. Proprietary code, data, and operational information are not shared.
